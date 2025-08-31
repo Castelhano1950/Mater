@@ -1,0 +1,138 @@
+
+    body {
+      background-color: #4b3832;
+      color: #f0e6d2;
+      font-family: serif;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      border: 2px solid #c89b3c;
+      border-radius: 10px;
+    }
+    .secao {
+      margin-bottom: 40px;
+      padding: 20px;
+      border-bottom: 1px solid #c89b3c;
+    }
+    .secao:last-of-type {
+      border-bottom: none;
+    }
+    .secao img {
+      max-width: 150px;
+      height: auto;
+      margin: 0 15px;
+      vertical-align: middle;
+    }
+    .secao p {
+      display: inline-block;
+      max-width: 40%;
+      vertical-align: middle;
+      font-size: 1.1em;
+      line-height: 1.6;
+      text-align: left;
+    }
+    h1, h3, h5 { color: #ffd700; }
+    h2, h4, h6 { color: #8BAAAA; }
+    footer {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 2px solid #c89b3c;
+    }
+    footer img {
+      width: 100px;
+      height: auto;
+      margin: 0 15px;
+      transition: transform 0.3s ease;
+    }
+    footer img:hover {
+      transform: scale(1.1);
+      filter: brightness(1.2);
+    }
+    .grade-madeira {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    @media (min-width: 720px) {
+      .grade-madeira {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .bloco-madeira {
+      background-color: #e9d7b4;
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          rgba(139, 94, 60, 0.12) 0px,
+          rgba(139, 94, 60, 0.12) 2px,
+          rgba(233, 215, 180, 0.12) 2px,
+          rgba(233, 215, 180, 0.12) 6px
+        );
+      color: #3b2a20;
+      border: 1px solid rgba(139, 94, 60, 0.35);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .bloco-madeira .conteudo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .bloco-madeira img {
+      max-width: 96px;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid rgba(0,0,0,0.2);
+    }
+    .bloco-madeira h5 {
+      margin: 0 0 6px 0;
+      color: #5a3d2b;
+      font-size: 1.05rem;
+    }
+    .bloco-madeira p {
+      margin: 0;
+      max-width: none;
+      display: block;
+      color: #3b2a20;
+      line-height: 1.5;
+      font-size: 1rem;
+    }
+ /* Footer final com fundo madeira clara */
+    footer.credits {
+      background-color: #e9d7b4;
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          rgba(139, 94, 60, 0.12) 0px,
+          rgba(139, 94, 60, 0.12) 2px,
+          rgba(233, 215, 180, 0.12) 2px,
+          rgba(233, 215, 180, 0.12) 6px
+        );
+      border-top: 2px solid #c89b3c;
+      padding: 10px 0;
+      text-align: center;
+      max-width: 300px; /* Ajuste para um tamanho levemente maior que o texto */
+      margin: 0 auto; /* Centraliza o footer */
+    }
+    footer.credits p {
+      margin: 0;
+      color: #3b2a20;
+    }
+    footer.credits a {
+      color: #5a3d2b;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    footer.credits a:hover {
+      text-decoration: underline;
+    }
+

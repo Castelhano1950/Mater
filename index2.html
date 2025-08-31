@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarô de Thoth - Seleção Manual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Tarô de Thoth</h1>
+	<h3>Seleção Manual</h3>
+            <p>Selecione uma carta da lista para ver sua mensagem.</p>
+        </header>
+
+        <main>
+            <section id="oracle-section">
+                <h2>Oráculo Sagrado</h2>
+                <div class="card-selection">
+                    <label for="card-select">Escolha uma carta:</label>
+                    <select id="card-select">
+                        <option value="">-- Selecione uma carta --</option>
+                    </select>
+                    <button id="select-card-btn">Ver Carta</button>
+                </div>
+                
+                <div id="selected-card-display" style="display:none;">
+                    <img id="selected-card-image" src="" alt="">
+                    <div id="selected-card-video" style="display:none;"></div>
+                    <h3 id="selected-card-name"></h3>
+                    <p id="selected-card-description"></p>
+                    <div class="buttons">
+                        <button id="new-selection-btn">Nova Seleção</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="info-section">
+                <h2>Sobre o Tarô de Thoth</h2>
+                <p>
+                    O Tarô de Thoth é um sistema divinatório composto por 78 cartas sagradas, 
+                    cada uma carregando símbolos e significados profundos que conectam o consulente 
+                    com a sabedoria universal.
+                </p>
+                <p>
+                    As 22 cartas dos Arcanos Maiores representam as grandes lições da vida e 
+                    os arquétipos universais, enquanto as 56 cartas dos Arcanos Menores 
+                    (divididas em Paus, Espadas, Discos e Copas) refletem as experiências 
+                    cotidianas e os aspectos práticos da existência.
+                </p>
+            </section>
+        </main>
+
+        <footer>
+	<a href="../ms/index.html"><img src="../assets/ms_back.jpg" alt="Magia Sexual"></a>
+            <a href="index.html"><img src="../assets/nth_back.jpg" alt="Link para INDEX.HTML TH "></a>
+      	<a href="../zp/index.html"><img src="../assets/zp_back.jpg" alt="Link para a página ZP"></a>
+     	<a href="../dt/index.html"><img src="../assets/dt_back.jpg" alt="Link para a página DT" >	</a>
+
+      	<a href="../ma/index.html"><img src="../assets/ma_back.jpg" alt="Link para a página MA"></a>
+
+            <p>© 2025 Tarô de Thoth - Sabedoria Ancestral para os Tempos Modernos</p>
+                    <a href="../index.html">
+                <img src="../assets/home.jpg" alt="Link para Home">
+            </a>
+</footer>
+    </div>
+
+    <script src="cardsData.js"></script>
+    <script src="script2.js"></script>
+</body>
+</html>
+

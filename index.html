@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Tarô de Thoth</title>
+   <link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="custom-modal.css"> 
+</head>
+<body>
+   <div class="container">
+       <header>
+           <h1>Tarô de Thoth</h1>
+               <p>Descubra os mistérios do universo através das 78 cartas sagradas do Tarô de Thoth. Deixe que a sabedoria ancestral guie seu caminho.</p>
+       </header>
+
+       <main>
+<p id="orientacao">Para receber uma orientação, concentre-se em sua pergunta e clique em uma carta abaixo</p>
+           <section id="oracle-section">
+                
+
+               <div id="card-grid"></div>
+
+               <p id="message-area"></p>
+               <div id="selected-card-display" style="display:none;">
+
+                   <img id="selected-card-image" src="" alt="">
+                   <div id="selected-card-video" style="display:none;"></div>
+
+
+ 		<h5 id="selected-card-titulo"></h5>
+
+		<h3 id="selected-card-number"></h3>
+                   <h4 id="selected-card-name"></h4>
+                   <p id="selected-card-description"></p>
+<div class="buttons">
+   <button id="new-reading-btn">Nova Consulta</button>
+   <button id="back-to-cards-btn">Voltar às Cartas</button>
+<button onclick="showPixDialogForTarologa()"> Pregunta para Taróloga</button>
+</div>
+
+               </div>
+           </section>
+
+           <section id="info-section">
+               <h2>Sobre o Tarô de Thoth</h2>
+               <p> O Tarô de Thoth é um sistema divinatório composto por 78 cartas sagradas, cada uma carregando símbolos e significados profundos que conectam o consulente com a sabedoria universal.</p>
+
+	<p>As 22 cartas dos Arcanos Maiores representam as grandes lições da vida e os arquétipos universais; as 40 cartas dos Arcanos Menores (divididas em Paus, Espadas, Ouros e Copas) refletem as experiências cotidianas e os aspectos práticos da existência, complementadas pelas 16 cartas da corte(Cavaleiros, Príncipes, Princesas e Rainhas) .</p>
+           </section>
+        	</main>
+
+       <!-- Rodapé com os links -->
+       <footer>
+	<a href="../ms/index.html"><img src="../assets/ms_back.jpg" alt="Link para INDEX MS"></a>
+	<a href="index2.html"><img src="../assets/nth_back.jpg" alt="Link para INDEX2 TH"></a>            
+	<a href="../zp/index.html"><img src="../assets/zp_back.jpg" alt="Link para a página ZP"></a>
+	<a href="../dt/index.html"><img src="../assets/dt_back.jpg" alt="Link para a página DT"></a>
+	<a href="../ma/index.html"><img src="../assets/ma_back.jpg" alt="Link para a página MA"></a>
+
+           <p>© 2025 Tarô de Thoth - Sabedoria Ancestral para os Tempos Modernos</p>
+           <a href="../index.html">
+               <img src="../assets/home.jpg" alt="Link para Home">
+           </a>
+       </footer>
+   </div>
+
+
+
+   <script src="cardsData.js"></script>
+   <script src="script.js"></script>
+	<script src="custom-modal.js"></script>
+   <script>
+        function showPixDialogForTarologa() {
+            customModal.pixWarning(
+                // Quando aceita o pagamento
+                () => {
+                    console.log('Usuário aceitou consulta paga');
+                    // Redirecionar para sua página
+                    window.location.href = 'jogo3/index.html';
+                },
+                // Quando recusa o pagamento (opcional)
+                () => {
+                    console.log('Usuário cancelou consulta');
+                    // Opcional: fazer algo quando cancela
+                }
+            );
+        }
+   </script>
+</body>
+</html>
